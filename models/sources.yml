@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: sales-analytics-516108
+    schema: sales_dataset
+    tables:
+      - name: raw_sales

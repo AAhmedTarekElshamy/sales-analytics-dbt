@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: fct_daily_revenue
+    columns:
+      - name: total_orders
+        tests:
+          - not_null
+
+  - name: stg_sales
+    columns:
+      - name: country
+        tests:
+          - not_null
